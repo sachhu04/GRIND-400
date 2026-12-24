@@ -91,7 +91,9 @@ The build runs as a static site with relative assets and hash-based routing. It 
 2. In the GitHub repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
 3. Open **Actions → Check GRIND 400 and deploy to GitHub Pages**, select **Run workflow** on `main`, and open the deployment URL when it succeeds. For this repository, the default address is `https://sachhu04.github.io/GRIND-400/`.
 
-The workflow checks lint, types, unit tests, the dataset against the PDF, the production build, and Playwright on pull requests and pushes to `main`. Publishing `dist/` requires a manual run on `main` and passing checks. If you have progress on localhost, export it there and import it on the hosted site. [GitHub Pages workflow guide](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+Pull requests and pushes to `main` run lint, type checking, unit tests, PDF and dataset validation, the production build, and Playwright. **Deploy** is skipped on these runs. **Re-run all jobs** repeats the original trigger, so use **Run workflow** on `main` to publish after the checks pass. The build job uses Ubuntu 24.04 for compatibility with the pinned Playwright version.
+
+If you have progress on localhost, export it there and import it on the hosted site. [GitHub Pages workflow guide](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 
 ### Other hosts
 
