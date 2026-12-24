@@ -1,5 +1,5 @@
 import { ArrowDown, ArrowUp, CornerDownLeft, Search } from 'lucide-react'
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Modal } from '../components/ui'
 import { problemNumber, problems } from '../data/catalog'
 import { searchMatches } from '../state/filters'
@@ -7,9 +7,10 @@ import { searchMatches } from '../state/filters'
 export function Command({ onClose, onProblem }: { onClose: () => void; onProblem: (id: number) => void }) {
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState(0)
+  const input = useRef<HTMLInputElement>(null)
   const matches = problems.filter((problem) => searchMatches(problem, query)).slice(0, 8)
-  return <Modal open onClose={onClose} title="Find a problem" description="Search all 400 problems by title, topic, or number." className="command">
-    <label className="search-field command-search"><Search size={18} /><input type="search" aria-label="Search all problems"
+  return <Modal open onClose={onClose} title="Find a problem" description="Search all 400 problems by title, topic, or number." className="command" initialFocus={input}>
+    <label className="search-field command-search"><Search size={18} /><input ref={input} type="search" aria-label="Search all problems"
       aria-controls="command-results" placeholder="Type to search…" value={query} onChange={(event) => { setQuery(event.target.value); setSelected(0) }}
       onKeyDown={(event) => {
         if (!matches.length) return

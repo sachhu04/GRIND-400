@@ -1,9 +1,9 @@
 import {
-  ArrowUpRight, Bookmark, ChartNoAxesCombined, ChevronRight, Github, LayoutDashboard, ListTodo, Menu, Moon,
+  ArrowUpRight, Bookmark, ChartNoAxesCombined, ChevronRight, Github, Keyboard, LayoutDashboard, ListTodo, Menu, Moon,
   PanelLeftClose, PanelLeftOpen, RotateCcw, Search, Settings2, Sun, X,
 } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { routeHref, type WorkspacePage } from '../state/navigation'
+import { modifierKey, routeHref, type WorkspacePage } from '../state/navigation'
 import { Brand } from './Brand'
 import { IconButton } from './ui'
 
@@ -16,26 +16,46 @@ const routes = [
   { id: 'settings', title: 'Settings', icon: Settings2 },
 ] as const
 
-const shortcut = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘ K' : 'Ctrl K'
-
-export function Shell({ page, theme, onTheme, onSearch, children }: {
+export function Shell({ page, theme, onTheme, onSearch, onShortcuts, children }: {
   page: WorkspacePage
   theme: 'dark' | 'light'
   onTheme: () => void
   onSearch: () => void
+  onShortcuts: () => void
   children: ReactNode
 }) {
   const [compact, setCompact] = useState(false)
   const [mobile, setMobile] = useState(false)
   const menuButton = useRef<HTMLButtonElement>(null)
   const closeButton = useRef<HTMLButtonElement>(null)
+  const sidebar = useRef<HTMLElement>(null)
+  const main = useRef<HTMLElement>(null)
+  const focusAfterClose = useRef<'menu' | 'main' | undefined>(undefined)
   useEffect(() => {
-    if (!mobile) return
+    if (!mobile) {
+      if (focusAfterClose.current === 'main') main.current?.focus()
+      if (focusAfterClose.current === 'menu') menuButton.current?.focus()
+      focusAfterClose.current = undefined
+      return
+    }
     closeButton.current?.focus()
     const close = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
+        event.preventDefault()
+        focusAfterClose.current = 'menu'
         setMobile(false)
-        menuButton.current?.focus()
+      }
+      if (event.key === 'Tab' && sidebar.current) {
+        const links = sidebar.current.querySelectorAll<HTMLElement>('a[href], button')
+        const first = links[0]
+        const last = links[links.length - 1]
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault()
+          last?.focus()
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault()
+          first?.focus()
+        }
       }
     }
     const media = window.matchMedia('(min-width: 761px)')
@@ -49,17 +69,17 @@ export function Shell({ page, theme, onTheme, onSearch, children }: {
   }, [mobile])
 
   const closeMenu = () => {
+    focusAfterClose.current = 'menu'
     setMobile(false)
-    menuButton.current?.focus()
   }
 
   return <div className={`shell ${compact ? 'shell-compact' : ''}`}>
-    <a className="skip" href="#main" onClick={(event) => {
+    <a className="skip" href="#main" tabIndex={mobile ? -1 : undefined} onClick={(event) => {
       event.preventDefault()
       document.getElementById('main')?.focus()
     }}>Skip to content</a>
     {mobile && <button className="nav-scrim" aria-label="Close navigation" tabIndex={-1} onClick={closeMenu} />}
-    <aside id="sidebar" className={`sidebar ${mobile ? 'sidebar-mobile-open' : ''}`}>
+    <aside id="sidebar" ref={sidebar} className={`sidebar ${mobile ? 'sidebar-mobile-open' : ''}`}>
       <div className="sidebar-top">
         <Brand onClick={() => setMobile(false)} />
         <button ref={closeButton} className="button button-quiet icon-button mobile-close" type="button" aria-label="Close navigation" onClick={closeMenu}><X size={19} /></button>
@@ -69,7 +89,14 @@ export function Shell({ page, theme, onTheme, onSearch, children }: {
         {routes.map(({ id, title, icon: Icon }, index) => <div key={id}>
           {index === 5 && <div className="nav-label nav-label-secondary">Preferences</div>}
           <a className="nav-link" aria-current={page === id ? 'page' : undefined} href={routeHref(id)}
-            title={compact ? title : undefined} onClick={() => setMobile(false)}>
+            aria-label={title} title={compact ? title : undefined} onClick={() => {
+              if (mobile) {
+                focusAfterClose.current = 'main'
+                setMobile(false)
+              } else {
+                main.current?.focus()
+              }
+            }}>
             <Icon size={18} strokeWidth={1.8} /><span>{title}</span>{page === id && <i />}
           </a>
         </div>)}
@@ -91,15 +118,16 @@ export function Shell({ page, theme, onTheme, onSearch, children }: {
           <span className="top-divider" /><a href={routeHref('overview')}>Workspace</a><ChevronRight size={13} /><span>{routes.find(({ id }) => id === page)?.title}</span>
         </div>
         <div className="top-actions">
-          <button className="search-trigger" type="button" onClick={onSearch} aria-label={`Search problems ${shortcut}`} aria-keyshortcuts="Control+K Meta+K">
-            <Search size={16} /><span>Search problems</span><kbd>{shortcut}</kbd>
+          <button className="search-trigger" type="button" onClick={onSearch} aria-label={`Search problems ${modifierKey} K`} aria-keyshortcuts="Control+K Meta+K">
+            <Search size={16} /><span>Search problems</span><kbd>{modifierKey} K</kbd>
           </button>
+          <IconButton label="Keyboard shortcuts" aria-keyshortcuts="Control+/ Meta+/" onClick={onShortcuts}><Keyboard size={18} /></IconButton>
           <IconButton label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'} onClick={onTheme}>
             {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
           </IconButton>
         </div>
       </div>
-      <main id="main" tabIndex={-1}>{children}</main>
+      <main id="main" tabIndex={-1} ref={main}>{children}</main>
     </div>
   </div>
 }

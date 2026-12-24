@@ -3,12 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Practice 400 data structures and algorithms problems. Track progress, build a streak, and revisit your notes." />
+    <meta name="description" content="Practice 400 data structures and algorithms problems across 31 topics. Track your progress, keep notes, and plan revisions." />
+    <meta name="theme-color" content="#09090b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="GRIND 400" />
+    <meta property="og:title" content="GRIND 400 — DSA Practice" />
+    <meta property="og:description" content="A 400-problem interview preparation sheet with progress tracking, notes, and spaced repetition." />
+    <meta property="og:url" content="https://sachhu04.github.io/GRIND-400/" />
+    <meta property="og:image" content="https://sachhu04.github.io/GRIND-400/social-preview.png" />
+    <meta property="og:image:width" content="1440" />
+    <meta property="og:image:height" content="1000" />
+    <meta property="og:image:alt" content="GRIND 400 dashboard with progress, a daily goal, streaks, and practice activity" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="GRIND 400 — DSA Practice" />
+    <meta name="twitter:description" content="Practice 400 data structures and algorithms problems and track your progress." />
+    <meta name="twitter:image" content="https://sachhu04.github.io/GRIND-400/social-preview.png" />
+    <meta name="twitter:image:alt" content="GRIND 400 progress dashboard" />
+    <link rel="canonical" href="https://sachhu04.github.io/GRIND-400/" />
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%icon-192.png" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="preload" as="font" type="font/woff2" href="%BASE_URL%fonts/space-grotesk.woff2" crossorigin />
     <title>GRIND 400 — DSA Practice</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="landing">
+        <main class="landing-main">
+          <section class="landing-wrap landing-hero" aria-labelledby="static-landing-title">
+            <div class="landing-intro">
+              <h1 id="static-landing-title">400 problems. <br /><em>One goal.</em></h1>
+              <p>Prepare for software engineering interviews with 31 data structures and algorithms topics. Follow the sheet in order and revisit the problems you want to practice again.</p>
+              <div class="landing-actions">
+                <a class="button button-primary" href="#/overview">Start practicing</a>
+                <a class="button button-default" href="#/sheet">Browse problems</a>
+              </div>
+              <noscript><p>Enable JavaScript to use the problem sheet and save your progress.</p></noscript>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -4,6 +4,8 @@ export const pages = ['overview', 'sheet', 'revision', 'bookmarks', 'analytics',
 export type WorkspacePage = typeof pages[number]
 export type Page = WorkspacePage | 'home'
 
+export const modifierKey = /Mac|iPhone|iPad/.test(globalThis.navigator?.platform ?? '') ? '⌘' : 'Ctrl'
+
 export function routeHref(page: Page, params = new URLSearchParams()) {
   const query = params.toString()
   return `#/${page === 'home' ? '' : page}${query ? '?' + query : ''}`

@@ -1,8 +1,9 @@
 import { Bookmark, Check, RotateCcw, Shuffle } from 'lucide-react'
+import { useEffect, useRef } from 'react'
 import { Button, Modal } from '../components/ui'
 import { problemNumber, type Problem } from '../data/catalog'
 import { isSolved, needsReview, type Entry } from '../state/progress'
-import { Difficulty, PracticeLinks, StatusSelect, type ProblemActions } from './Problems'
+import { Difficulty, PracticeLinks, StatusSelect, type ProblemActions } from './ProblemControls'
 
 export function ProblemDetail({ problem, entry, actions, onClose, onNotes, onReviewed, shuffle }: {
   problem: Problem
@@ -13,6 +14,11 @@ export function ProblemDetail({ problem, entry, actions, onClose, onNotes, onRev
   onReviewed: (id: number) => void
   shuffle?: { canContinue: boolean; run: () => void }
 }) {
+  const noteField = useRef<HTMLTextAreaElement>(null)
+  useEffect(() => {
+    const field = noteField.current
+    if (field && document.activeElement !== field) field.value = entry.notes
+  }, [entry.notes, problem.id])
   const schedule = entry.review ? `Due ${entry.review.due}` : 'Marked for revision'
   return <Modal open onClose={onClose} title={problem.title} description={`#${problemNumber(problem.id)} · ${problem.topic}`}>
     <div className="detail-content">
@@ -35,7 +41,7 @@ export function ProblemDetail({ problem, entry, actions, onClose, onNotes, onRev
       {needsReview(entry) && <div className="detail-review"><span>{schedule}</span><Button onClick={() => onReviewed(problem.id)}>Complete revision</Button></div>}
       {entry.solvedAt && <p className="muted detail-date">Last solved {new Date(entry.solvedAt).toLocaleDateString()}</p>}
       <label className="notes-field"><span>Personal notes</span>
-        <textarea key={problem.id} value={entry.notes} maxLength={10000} aria-describedby="notes-help"
+        <textarea ref={noteField} key={problem.id} defaultValue={entry.notes} maxLength={10000} aria-describedby="notes-help"
           onChange={(event) => onNotes(problem.id, event.target.value)} placeholder="Approach, edge cases, or what to revisit…" rows={4} />
       </label>
       <p id="notes-help" className="muted detail-note-help">Notes save as you type.</p>

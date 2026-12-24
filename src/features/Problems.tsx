@@ -1,55 +1,12 @@
-import { Bookmark, ChevronDown, ChevronRight, Code2, ExternalLink, FileText, Filter, Layers3, RotateCcw, Search, SearchX } from 'lucide-react'
+import { Bookmark, ChevronDown, ChevronRight, FileText, Filter, Layers3, RotateCcw, Search, SearchX, Shuffle } from 'lucide-react'
 import { memo, useState } from 'react'
 import { difficulties, platforms, problemNumber, topics, type Problem } from '../data/catalog'
 import { filterProblems, readFilters, sorts, type Filters } from '../state/filters'
 import { go, routeHref } from '../state/navigation'
-import { blankEntry, isSolved, lookup, needsReview, statuses, type Entry, type Progress, type Status } from '../state/progress'
+import { blankEntry, isSolved, lookup, needsReview, statuses, type Entry, type Progress } from '../state/progress'
 import { Button, Empty, IconButton, PageHeading, ProgressBar } from '../components/ui'
 
-export interface ProblemActions {
-  open: (id: number) => void
-  status: (id: number, status: Status) => void
-  bookmark: (id: number) => void
-  review: (id: number) => void
-}
-
-const initials: Record<string, string> = { LeetCode: 'LC', GeeksforGeeks: 'GfG', Code360: '360', takeUforward: 'TUF', InterviewBit: 'IB', NeetCode: 'NC', SPOJ: 'SJ', CSES: 'CS', LintCode: 'Lint', CodeBaobab: 'CB', 'Library Checker': 'YC' }
-
-export function PracticeLinks({ problem, compact = false }: { problem: Problem; compact?: boolean }) {
-  if (!problem.links.length) {
-    const query = encodeURIComponent(`${problem.title} coding practice problem`)
-    return <a className={`platform-link ${compact ? 'platform-compact' : ''}`} href={`https://www.google.com/search?q=${query}`}
-      target="_blank" rel="noreferrer" title="Search fallback">
-      <Search size={14} /><span className={compact ? 'sr-only' : ''}>Search fallback</span>
-      <span className="sr-only"> for {problem.title}, opens in a new tab</span>
-    </a>
-  }
-  const links = compact ? problem.links.slice(0, 1) : problem.links
-  return <div className="platform-links">{links.map((link, index) => {
-    const symbol = initials[link.platform]
-    const platform = `${link.platform}${link.label ? ' · ' + link.label : ''}${link.premium ? ' (Premium)' : ''}`
-    const style = compact ? 'platform-compact' : index === 0 ? 'platform-preferred' : ''
-    return <a key={link.url} className={`platform-link ${style}`} href={link.url} target="_blank" rel="noreferrer"
-      title={platform}>
-      <b className={`platform-symbol platform-${symbol?.toLowerCase() ?? 'other'}`}>{symbol ?? <Code2 size={13} />}</b>
-      <span className={compact ? 'sr-only' : ''}>{platform}</span>
-      <span className="sr-only"> for {problem.title}, opens in a new tab</span><ExternalLink size={13} />
-    </a>
-  })}
-    {compact && problem.links.length > 1 && <small className="more-platforms" title="More platforms in problem details">+{problem.links.length - 1}</small>}
-  </div>
-}
-
-export function Difficulty({ value }: { value: Problem['difficulty'] }) {
-  return <span className={`difficulty difficulty-${value.toLowerCase()}`}><i />{value}</span>
-}
-
-export function StatusSelect({ title, status, onChange }: { title: string; status: Status; onChange: (status: Status) => void }) {
-  return <select aria-label={`Status for ${title}`} className={`status-select status-${status.toLowerCase().replace(' ', '-')}`}
-    value={status} onChange={(event) => onChange(event.target.value as Status)}>
-    {statuses.map((value) => <option key={value}>{value}</option>)}
-  </select>
-}
+import { Difficulty, PracticeLinks, StatusSelect, type ProblemActions } from './ProblemControls'
 
 const ProblemRow = memo(function ProblemRow({ problem, entry, actions }: {
   problem: Problem
@@ -58,8 +15,8 @@ const ProblemRow = memo(function ProblemRow({ problem, entry, actions }: {
 }) {
   const { id, title, difficulty } = problem
   return <tr className="problem-row">
-    <td><input className="solve-checkbox" type="checkbox" checked={isSolved(entry)} aria-label={`Solved: ${title}`}
-      onChange={(event) => actions.status(id, event.target.checked ? 'Solved' : 'Not Started')} /></td>
+    <td><label className="solve-control"><input className="solve-checkbox" type="checkbox" checked={isSolved(entry)} aria-label={`Solved: ${title}`}
+      onChange={(event) => actions.status(id, event.target.checked ? 'Solved' : 'Not Started')} /></label></td>
     <td className="problem-id">{problemNumber(id)}</td>
     <th scope="row"><button className="problem-title" type="button" onClick={() => actions.open(id)}>{title}</button></th>
     <td><Difficulty value={difficulty} /></td>
@@ -83,7 +40,7 @@ const options = [
   { key: 'sort', label: 'Sheet order', values: sorts.slice(1) },
 ] as const
 
-export function ProblemSheet({ progress, params, actions }: { progress: Progress; params: URLSearchParams; actions: ProblemActions }) {
+export function ProblemSheet({ progress, params, actions, onShuffle }: { progress: Progress; params: URLSearchParams; actions: ProblemActions; onShuffle: () => void }) {
   const filters = readFilters(params)
   const [expanded, setExpanded] = useState<Record<string, boolean>>({})
   const [showFilters, setShowFilters] = useState(false)
@@ -98,6 +55,7 @@ export function ProblemSheet({ progress, params, actions }: { progress: Progress
   function change(key: keyof Filters, value: string | boolean) {
     const next = new URLSearchParams(params)
     next.delete('problem')
+    next.delete('shuffle')
     if (value) next.set(key, typeof value === 'boolean' ? '1' : value)
     else next.delete(key)
     setExpanded({})
@@ -105,9 +63,10 @@ export function ProblemSheet({ progress, params, actions }: { progress: Progress
   }
 
   return <>
-    <PageHeading title="Problem sheet" subtitle="400 problems in the original GRIND 400 sequence." actions={
+    <PageHeading title="Problem sheet" subtitle="400 problems in the original GRIND 400 sequence." actions={<>
+      <Button onClick={onShuffle} disabled={!result.length}><Shuffle size={16} /> Random problem</Button>
       <a className="button button-default" href={routeHref('bookmarks')}><Bookmark size={16} /> Bookmarks</a>
-    } />
+    </>} />
     <section className="panel sheet-controls" aria-label="Problem filters">
       <div className="sheet-search-row">
         <label className="search-field"><Search size={17} />

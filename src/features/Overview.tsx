@@ -1,9 +1,9 @@
 import { ArrowRight, ArrowUpRight, CalendarDays, Check, CircleCheck, Clock3, Flame, ListTodo, RotateCcw, Shuffle, Target } from 'lucide-react'
 import { useMemo, useRef, useState } from 'react'
-import { motion, useReducedMotion } from 'framer-motion'
 import { problemById, problemNumber, problems } from '../data/catalog'
 import { openProblem, routeHref } from '../state/navigation'
-import { isSolved, lookup, moveDay, solvedByDay, type Progress, type summarize } from '../state/progress'
+import { completionEstimate, type summarize } from '../state/metrics'
+import { isSolved, lookup, moveDay, solvedByDay, type Progress } from '../state/progress'
 import { Button, Empty, PageHeading, ProgressBar } from '../components/ui'
 
 type Summary = ReturnType<typeof summarize>
@@ -87,8 +87,9 @@ export function TopicProgress({ summary }: { summary: Summary }) {
 }
 
 export function Overview({ progress, summary, today, onShuffle }: { progress: Progress; summary: Summary; today: string; onShuffle: () => void }) {
-  const reduced = useReducedMotion()
   const next = problems.find((problem) => !isSolved(lookup(progress, problem.id)))
+  const resume = progress.lastOpened ? problemById.get(progress.lastOpened) : next
+  const estimate = completionEstimate(progress.activity, today, summary.remaining)
   const goal = progress.settings.goal
   const segments = Math.min(goal, 12)
   const completedSegments = Math.min(segments, Math.floor(summary.today / goal * segments))
@@ -102,8 +103,8 @@ export function Overview({ progress, summary, today, onShuffle }: { progress: Pr
     <PageHeading title="Practice overview" subtitle="400 Problems. One Goal." actions={<>
       <Button onClick={onShuffle}
         disabled={!next}><Shuffle size={16} /> Random problem</Button>
-      <Button tone="primary" disabled={!next} onClick={() => { if (next) openProblem(next.id) }}>
-        {summary.solved ? 'Continue solving' : 'Start solving'} <ArrowRight size={17} />
+      <Button tone="primary" disabled={!resume} onClick={() => { if (resume) openProblem(resume.id) }}>
+        {progress.lastOpened ? 'Resume last problem' : summary.solved ? 'Continue solving' : 'Start solving'} <ArrowRight size={17} />
       </Button>
     </>} />
     <div className="overview-grid">
@@ -121,12 +122,13 @@ export function Overview({ progress, summary, today, onShuffle }: { progress: Pr
             <svg viewBox="0 0 124 124" aria-hidden="true">
               <circle cx="62" cy="62" r="55" className="ring-ticks" />
               <circle cx="62" cy="62" r="46" className="ring-track" />
-              <motion.circle cx="62" cy="62" r="46" className="ring-fill" pathLength="1"
-                initial={false} animate={{ strokeDasharray: `${Math.max(summary.percent / 100, 0.001)} 1` }} transition={{ duration: reduced ? 0 : .45 }} />
+              <circle cx="62" cy="62" r="46" className="ring-fill" pathLength="1"
+                style={{ strokeDasharray: `${Math.max(summary.percent / 100, 0.001)} 1` }} />
             </svg>
             <span><strong>{summary.percent % 1 ? summary.percent.toFixed(1).replace(/\.0$/, '') : summary.percent}%</strong><small>Complete</small></span>
           </div>
         </div>
+        {estimate && <p className="completion-estimate">Estimated finish <time dateTime={estimate}>{formatDate(estimate, { month: 'short', day: 'numeric', year: 'numeric' })}</time></p>}
         <div className="next-row">
           <span className="next-icon"><ArrowRight size={17} /></span>
           {next ? <button type="button" onClick={() => openProblem(next.id)}><small>Next up · #{problemNumber(next.id)}</small><span>{next.title}</span></button>

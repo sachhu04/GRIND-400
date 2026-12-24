@@ -1,6 +1,6 @@
 import * as Dialog from '@radix-ui/react-dialog'
 import { X } from 'lucide-react'
-import { useRef, type ComponentProps, type ReactNode } from 'react'
+import { useRef, type ComponentProps, type ReactNode, type RefObject } from 'react'
 
 type ButtonProps = ComponentProps<'button'> & { tone?: 'primary' | 'default' | 'quiet' | 'danger' }
 
@@ -12,12 +12,13 @@ export function IconButton({ label, className = '', ...props }: ButtonProps & { 
   return <Button tone="quiet" className={`icon-button ${className}`} aria-label={label} title={label} {...props} />
 }
 
-export function Modal({ open, onClose, title, description, className = '', children }: {
+export function Modal({ open, onClose, title, description, className = '', initialFocus, children }: {
   open: boolean
   onClose: () => void
   title: string
   description: string
   className?: string
+  initialFocus?: RefObject<HTMLElement | null>
   children: ReactNode
 }) {
   const opener = useRef<HTMLElement | null>(null)
@@ -25,8 +26,12 @@ export function Modal({ open, onClose, title, description, className = '', child
     <Dialog.Root open={open} onOpenChange={(next) => { if (!next) onClose() }}>
       <Dialog.Portal>
         <Dialog.Overlay className="modal-overlay" />
-        <Dialog.Content className={`modal ${className}`} onOpenAutoFocus={() => {
+        <Dialog.Content className={`modal ${className}`} onOpenAutoFocus={(event) => {
           opener.current = document.activeElement instanceof HTMLElement ? document.activeElement : null
+          if (initialFocus?.current) {
+            event.preventDefault()
+            initialFocus.current.focus()
+          }
         }} onCloseAutoFocus={(event) => {
           event.preventDefault()
           if (document.querySelector('[role="dialog"]')) return

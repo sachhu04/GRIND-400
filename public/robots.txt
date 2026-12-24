@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sachhu04.github.io/GRIND-400/sitemap.xml

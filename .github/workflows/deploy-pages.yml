@@ -1,13 +1,16 @@
-name: Deploy GRIND 400 to GitHub Pages
+name: Check GRIND 400 and deploy to GitHub Pages
 
 on:
+  pull_request:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: github-pages
+  group: grind-400-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -23,13 +26,24 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run lint
+      - run: npm run typecheck
       - run: npm test
+      - run: npm run validate:data
+      - name: Verify dataset against the PDF
+        run: |
+          python3 -m venv "$RUNNER_TEMP/grind-pdf"
+          "$RUNNER_TEMP/grind-pdf/bin/pip" install pypdf==6.16.2
+          "$RUNNER_TEMP/grind-pdf/bin/python" scripts/extract_problems.py --check
       - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
         with:
           path: dist
 
   deploy:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions:

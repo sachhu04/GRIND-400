@@ -1,10 +1,11 @@
 import { ArrowRight, Bookmark, Check, RotateCcw } from 'lucide-react'
 import { useState } from 'react'
 import { Button, Empty, PageHeading } from '../components/ui'
-import { problemNumber, problems } from '../data/catalog'
+import { problemNumber } from '../data/catalog'
 import { routeHref } from '../state/navigation'
-import { lookup, needsReview, type Progress } from '../state/progress'
-import { Difficulty, type ProblemActions } from './Problems'
+import { needsReview, type Progress } from '../state/progress'
+import { revisionViews } from '../state/revision'
+import { Difficulty, type ProblemActions } from './ProblemControls'
 
 const views = ['Revision queue', 'Attempted', 'Bookmarks', 'Notes'] as const
 type View = typeof views[number]
@@ -18,13 +19,7 @@ export function Review({ bookmarksOnly = false, progress, today, actions, onRevi
 }) {
   const [view, setView] = useState<View>('Revision queue')
   const current = bookmarksOnly ? 'Bookmarks' : view
-  const entries = problems.map((problem) => ({ problem, entry: lookup(progress, problem.id) }))
-  const collections = {
-    'Revision queue': entries.filter(({ entry }) => needsReview(entry)).sort((a, b) => (a.entry.review?.due ?? '').localeCompare(b.entry.review?.due ?? '')),
-    Attempted: entries.filter(({ entry }) => entry.status === 'Attempted'),
-    Bookmarks: entries.filter(({ entry }) => entry.bookmarked),
-    Notes: entries.filter(({ entry }) => entry.notes.trim()),
-  }
+  const collections = revisionViews(progress, today)
   const filtered = collections[current]
 
   return <>
@@ -42,7 +37,8 @@ export function Review({ bookmarksOnly = false, progress, today, actions, onRevi
         <div className="review-copy"><button type="button" className="problem-title" onClick={() => actions.open(problem.id)}>{problem.title}</button>
           <div className="review-meta"><Difficulty value={problem.difficulty} /><span>{entry.status}</span>
             {entry.solvedAt && <span>Last solved {new Date(entry.solvedAt).toLocaleDateString()}</span>}
-            {entry.review && <span className={entry.review.due <= today ? 'review-due' : ''}>Due {entry.review.due}</span>}
+            {entry.review ? <span className={entry.review.due <= today ? 'review-due' : ''}>Due {entry.review.due}</span>
+              : entry.status === 'Needs Revision' && <span className="review-due">Due now</span>}
           </div>
           {entry.notes && <p className="review-note">{entry.notes}</p>}
         </div>
