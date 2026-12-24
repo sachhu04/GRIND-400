@@ -1,0 +1,2002 @@
+[
+  {
+    "id": 1,
+    "title": "Find All Numbers Disappeared in Array",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 2,
+    "title": "Pascal Triangle",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 3,
+    "title": "Contains Duplicate",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 4,
+    "title": "Valid Anagram",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 5,
+    "title": "Two Sum",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 6,
+    "title": "Group Anagrams",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 7,
+    "title": "Top K Frequent Elements",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 8,
+    "title": "Encode and Decode Strings",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 9,
+    "title": "Valid Sudoku",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 10,
+    "title": "Longest Consecutive Sequence",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 11,
+    "title": "Majority Element I",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 12,
+    "title": "Majority Element II",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 13,
+    "title": "Maximum Subarray (Kadane's Algorithm)",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 14,
+    "title": "Maximum Product Subarray",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 15,
+    "title": "First Missing Positive",
+    "topic": "Arrays & Hashing"
+  },
+  {
+    "id": 16,
+    "title": "Product of Array Except Self",
+    "topic": "Prefix Sums & XOR"
+  },
+  {
+    "id": 17,
+    "title": "Longest Subarray with Sum K",
+    "topic": "Prefix Sums & XOR"
+  },
+  {
+    "id": 18,
+    "title": "Count Subarrays with Sum K",
+    "topic": "Prefix Sums & XOR"
+  },
+  {
+    "id": 19,
+    "title": "Count Subarrays with XOR K",
+    "topic": "Prefix Sums & XOR"
+  },
+  {
+    "id": 20,
+    "title": "Number of Ways to Split Array",
+    "topic": "Prefix Sums & XOR"
+  },
+  {
+    "id": 21,
+    "title": "Range Sum Query 2D - Immutable",
+    "topic": "Prefix Sums & XOR"
+  },
+  {
+    "id": 22,
+    "title": "Find The Original Array of Prefix Xor",
+    "topic": "Prefix Sums & XOR"
+  },
+  {
+    "id": 23,
+    "title": "XOR Queries of a Subarray",
+    "topic": "Prefix Sums & XOR"
+  },
+  {
+    "id": 24,
+    "title": "Longest Common Prefix",
+    "topic": "Strings"
+  },
+  {
+    "id": 25,
+    "title": "Add Binary",
+    "topic": "Strings"
+  },
+  {
+    "id": 26,
+    "title": "Longest Palindrome",
+    "topic": "Strings"
+  },
+  {
+    "id": 27,
+    "title": "Text Justification",
+    "topic": "Strings"
+  },
+  {
+    "id": 28,
+    "title": "Strong Password Checker",
+    "topic": "Strings"
+  },
+  {
+    "id": 29,
+    "title": "Move Zeroes",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 30,
+    "title": "Remove Duplicates from Sorted Array",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 31,
+    "title": "Valid Palindrome",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 32,
+    "title": "Two Sum II - Input Array Is Sorted",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 33,
+    "title": "Sort an Array of 0s, 1s and 2s",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 34,
+    "title": "3Sum",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 35,
+    "title": "4Sum",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 36,
+    "title": "Container With Most Water",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 37,
+    "title": "Trapping Rain Water",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 38,
+    "title": "Next Permutation",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 39,
+    "title": "Merge Two Sorted Arrays Without Extra Space",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 40,
+    "title": "Minimum Window to Sort",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 41,
+    "title": "Bag of Tokens",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 42,
+    "title": "Boats to Save People",
+    "topic": "Two Pointers & Array Techniques"
+  },
+  {
+    "id": 43,
+    "title": "Count Inversions",
+    "topic": "Sorting & Divide and Conquer"
+  },
+  {
+    "id": 44,
+    "title": "Reverse Pairs",
+    "topic": "Sorting & Divide and Conquer"
+  },
+  {
+    "id": 45,
+    "title": "Count of Smaller Numbers After Self",
+    "topic": "Sorting & Divide and Conquer"
+  },
+  {
+    "id": 46,
+    "title": "Maximum Gap",
+    "topic": "Sorting & Divide and Conquer"
+  },
+  {
+    "id": 47,
+    "title": "Best Time to Buy and Sell Stock",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 48,
+    "title": "Longest Substring Without Repeating Characters",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 49,
+    "title": "Maximum Points You Can Obtain from Cards",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 50,
+    "title": "Max Consecutive Ones III",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 51,
+    "title": "Longest Repeating Character Replacement",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 52,
+    "title": "Longest Substring with At Most K Distinct Characters",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 53,
+    "title": "Permutation in String",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 54,
+    "title": "Minimum Window Substring",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 55,
+    "title": "Number of Substrings Containing All Three Characters",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 56,
+    "title": "Binary Subarrays With Sum",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 57,
+    "title": "Count Number of Nice Subarrays",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 58,
+    "title": "Sliding Window Maximum",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 59,
+    "title": "Minimum Size Subarray Sum",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 60,
+    "title": "Fruit Into Baskets",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 61,
+    "title": "Maximum Sum of Distinct Subarrays With Length K",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 62,
+    "title": "Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 63,
+    "title": "Repeated DNA Sequences",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 64,
+    "title": "Sliding Subarray Beauty",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 65,
+    "title": "Subarray Product Less Than K",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 66,
+    "title": "Binary Search",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 67,
+    "title": "Sqrt(x)",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 68,
+    "title": "Find First and Last Position in Sorted Array",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 69,
+    "title": "Search a 2D Matrix",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 70,
+    "title": "Search a 2D Matrix II",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 71,
+    "title": "Find Peak Element",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 72,
+    "title": "Find Peak Element II",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 73,
+    "title": "Find Minimum in Rotated Sorted Array",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 74,
+    "title": "Search in Rotated Sorted Array",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 75,
+    "title": "Search in Rotated Sorted Array II",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 76,
+    "title": "Single Element in a Sorted Array",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 77,
+    "title": "Find Nth Root of a Number",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 78,
+    "title": "Koko Eating Bananas",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 79,
+    "title": "Aggressive Cows",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 80,
+    "title": "Book Allocation Problem / Split Array Largest Sum",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 81,
+    "title": "Matrix Median",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 82,
+    "title": "Kth Element of Two Sorted Arrays",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 83,
+    "title": "Median of Two Sorted Arrays",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 84,
+    "title": "Minimum Speed to Arrive on Time",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 85,
+    "title": "Capacity To Ship Packages Within D Days",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 86,
+    "title": "Find in Mountain Array",
+    "topic": "Binary Search & Search on Answer"
+  },
+  {
+    "id": 87,
+    "title": "Delete Node in a Linked List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 88,
+    "title": "Remove Linked List Elements",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 89,
+    "title": "Reverse Linked List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 90,
+    "title": "Merge Two Sorted Lists",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 91,
+    "title": "Middle of the Linked List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 92,
+    "title": "Linked List Cycle",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 93,
+    "title": "Linked List Cycle II (Start of Loop)",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 94,
+    "title": "Length of Loop in Linked List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 95,
+    "title": "Intersection of Two Linked Lists",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 96,
+    "title": "Palindrome Linked List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 97,
+    "title": "Remove Nth Node From End of List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 98,
+    "title": "Reorder List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 99,
+    "title": "Sort a Linked List of 0s, 1s and 2s",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 100,
+    "title": "Add Two Numbers",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 101,
+    "title": "Rotate List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 102,
+    "title": "Sort List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 103,
+    "title": "Copy List with Random Pointer",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 104,
+    "title": "Find the Duplicate Number",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 105,
+    "title": "Merge K Sorted Lists",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 106,
+    "title": "Reverse Nodes in K-Group",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 107,
+    "title": "Flattening of a Linked List",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 108,
+    "title": "Swap Nodes in Pairs",
+    "topic": "Linked Lists"
+  },
+  {
+    "id": 109,
+    "title": "Valid Parentheses",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 110,
+    "title": "Evaluate Reverse Polish Notation",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 111,
+    "title": "Next Greater Element",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 112,
+    "title": "Next Greater Element II",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 113,
+    "title": "Daily Temperatures",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 114,
+    "title": "Stock Span Problem",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 115,
+    "title": "Car Fleet",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 116,
+    "title": "Asteroid Collision",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 117,
+    "title": "Celebrity Problem",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 118,
+    "title": "Sum of Subarray Minimums",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 119,
+    "title": "Sum of Subarray Ranges",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 120,
+    "title": "Remove K Digits",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 121,
+    "title": "Largest Rectangle in Histogram",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 122,
+    "title": "Maximal Rectangle",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 123,
+    "title": "Decode String",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 124,
+    "title": "Longest Valid Parentheses",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 125,
+    "title": "Basic Calculator",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 126,
+    "title": "Number of Atoms",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 127,
+    "title": "Next Greater Node In Linked List",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 128,
+    "title": "Maximum Width Ramp",
+    "topic": "Stacks & Monotonic Structures"
+  },
+  {
+    "id": 129,
+    "title": "Subsets / Power Set (also solve using bitmasks)",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 130,
+    "title": "Subsets II",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 131,
+    "title": "Generate Parentheses",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 132,
+    "title": "Letter Combinations of a Phone Number",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 133,
+    "title": "Combination Sum",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 134,
+    "title": "Combination Sum II",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 135,
+    "title": "Permutations",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 136,
+    "title": "Palindrome Partitioning",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 137,
+    "title": "Word Search",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 138,
+    "title": "N-Queens",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 139,
+    "title": "Sudoku Solver",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 140,
+    "title": "Permutations II",
+    "topic": "Recursion & Backtracking"
+  },
+  {
+    "id": 141,
+    "title": "Heapify Algorithm",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 142,
+    "title": "Build Heap from an Array",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 143,
+    "title": "Implement Min Heap",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 144,
+    "title": "Kth Largest Element in a Stream",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 145,
+    "title": "Last Stone Weight",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 146,
+    "title": "K Closest Points to Origin",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 147,
+    "title": "Kth Largest Element in an Array",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 148,
+    "title": "Task Scheduler",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 149,
+    "title": "Find Median from Data Stream",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 150,
+    "title": "Find K Pairs with Smallest Sums",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 151,
+    "title": "IPO",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 152,
+    "title": "The Skyline Problem",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 153,
+    "title": "Minimum Cost to Hire K Workers",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 154,
+    "title": "Minimum Number of Refueling Stops",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 155,
+    "title": "Ugly Number II",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 156,
+    "title": "Kth Smallest Element in a Sorted Matrix",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 157,
+    "title": "Smallest Range Covering Elements from K Lists",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 158,
+    "title": "Sliding Window Median",
+    "topic": "Heaps & Priority Queues"
+  },
+  {
+    "id": 159,
+    "title": "Min Stack",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 160,
+    "title": "Implement Stack using Queues",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 161,
+    "title": "Implement Queue using Stacks",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 162,
+    "title": "Design Circular Deque",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 163,
+    "title": "Design Browser History",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 164,
+    "title": "LRU Cache",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 165,
+    "title": "LFU Cache",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 166,
+    "title": "Maximum Frequency Stack",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 167,
+    "title": "Snapshot Array",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 168,
+    "title": "Design Twitter",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 169,
+    "title": "Time Based Key-Value Store",
+    "topic": "Data Structure Design"
+  },
+  {
+    "id": 170,
+    "title": "Jump Game",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 171,
+    "title": "Jump Game II",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 172,
+    "title": "Gas Station",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 173,
+    "title": "Hand of Straights",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 174,
+    "title": "Merge Triplets to Form Target Triplet",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 175,
+    "title": "Partition Labels",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 176,
+    "title": "Valid Parenthesis String (with Wildcards)",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 177,
+    "title": "Candy",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 178,
+    "title": "N Meetings in One Room",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 179,
+    "title": "Insert Interval",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 180,
+    "title": "Merge Intervals",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 181,
+    "title": "Non-overlapping Intervals",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 182,
+    "title": "Meeting Rooms",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 183,
+    "title": "Meeting Rooms II",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 184,
+    "title": "Minimum Number of Platforms Required for a Railway",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 185,
+    "title": "Job Sequencing Problem",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 186,
+    "title": "Minimum Interval to Include Each Query",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 187,
+    "title": "Largest Number",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 188,
+    "title": "My Calendar II",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 189,
+    "title": "Minimum Number of Arrows to Burst Balloons",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 190,
+    "title": "Car Pooling",
+    "topic": "Greedy & Intervals"
+  },
+  {
+    "id": 191,
+    "title": "Binary Tree Inorder Traversal",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 192,
+    "title": "Symmetric Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 193,
+    "title": "Path Sum",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 194,
+    "title": "Path Sum II",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 195,
+    "title": "Invert Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 196,
+    "title": "Maximum Depth of Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 197,
+    "title": "Minimum Depth of Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 198,
+    "title": "Diameter of Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 199,
+    "title": "Balanced Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 200,
+    "title": "Same Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 201,
+    "title": "Subtree of Another Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 202,
+    "title": "Binary Tree Level Order Traversal",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 203,
+    "title": "Binary Tree Zigzag Level Order Traversal",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 204,
+    "title": "Deepest Leaves Sum",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 205,
+    "title": "Binary Tree Right and Left Side View",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 206,
+    "title": "Top View of Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 207,
+    "title": "Maximum Width of Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 208,
+    "title": "Boundary Traversal of Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 209,
+    "title": "Vertical Order Traversal of Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 210,
+    "title": "Count Good Nodes in Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 211,
+    "title": "Print Root-to-Leaf Paths in Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 212,
+    "title": "Lowest Common Ancestor of a Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 213,
+    "title": "All Nodes Distance K in Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 214,
+    "title": "Minimum Time to Burn a Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 215,
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 216,
+    "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 217,
+    "title": "Morris Inorder Traversal",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 218,
+    "title": "Binary Tree Maximum Path Sum",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 219,
+    "title": "Serialize and Deserialize Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 220,
+    "title": "Maximum Level Sum of Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 221,
+    "title": "Even Odd Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 222,
+    "title": "Reverse Odd Levels of Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 223,
+    "title": "Add One Row to Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 224,
+    "title": "Maximum Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 225,
+    "title": "Smallest String Starting From Leaf",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 226,
+    "title": "Insufficient Nodes in Root to Leaf Paths",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 227,
+    "title": "Pseudo-Palindromic Paths in a Binary Tree",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 228,
+    "title": "Sum Root to Leaf Numbers",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 229,
+    "title": "Maximum Difference Between Node and Ancestor",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 230,
+    "title": "Lowest Common Ancestor of Deepest Leaves",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 231,
+    "title": "Kth Ancestor of a Tree Node",
+    "topic": "Binary Trees"
+  },
+  {
+    "id": 232,
+    "title": "Insert a Node in a Binary Search Tree",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 233,
+    "title": "Delete a Node in a Binary Search Tree",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 234,
+    "title": "Validate Binary Search Tree",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 235,
+    "title": "Lowest Common Ancestor of a Binary Search Tree",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 236,
+    "title": "Kth Smallest and Kth Largest Elements in a BST",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 237,
+    "title": "Inorder Successor and Predecessor in BST",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 238,
+    "title": "Construct a BST from Preorder Traversal",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 239,
+    "title": "Two Sum IV - Input Is a BST",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 240,
+    "title": "Recover Binary Search Tree",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 241,
+    "title": "Largest BST in a Binary Tree",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 242,
+    "title": "Range Sum of BST",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 243,
+    "title": "Minimum Absolute Difference in BST",
+    "topic": "Binary Search Trees"
+  },
+  {
+    "id": 244,
+    "title": "Implement Trie (Prefix Tree)",
+    "topic": "Tries"
+  },
+  {
+    "id": 245,
+    "title": "Trie Implementation and Advanced Operations (Trie II)",
+    "topic": "Tries"
+  },
+  {
+    "id": 246,
+    "title": "Design Add and Search Words Data Structure",
+    "topic": "Tries"
+  },
+  {
+    "id": 247,
+    "title": "Longest Word with All Prefixes",
+    "topic": "Tries"
+  },
+  {
+    "id": 248,
+    "title": "Number of Distinct Substrings in a String",
+    "topic": "Tries"
+  },
+  {
+    "id": 249,
+    "title": "Word Search II",
+    "topic": "Tries"
+  },
+  {
+    "id": 250,
+    "title": "Maximum XOR of Two Numbers in an Array",
+    "topic": "Tries"
+  },
+  {
+    "id": 251,
+    "title": "Maximum XOR with an Element from an Array",
+    "topic": "Tries"
+  },
+  {
+    "id": 252,
+    "title": "Palindrome Pairs",
+    "topic": "Tries"
+  },
+  {
+    "id": 253,
+    "title": "Concatenated Words",
+    "topic": "Tries"
+  },
+  {
+    "id": 254,
+    "title": "Flood Fill",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 255,
+    "title": "Number of Islands",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 256,
+    "title": "Max Area of Island",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 257,
+    "title": "Clone Graph",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 258,
+    "title": "Rotting Oranges",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 259,
+    "title": "Distance of Nearest Cell Having One",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 260,
+    "title": "Walls and Gates",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 261,
+    "title": "Pacific Atlantic Water Flow",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 262,
+    "title": "Surrounded Regions",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 263,
+    "title": "Number of Distinct Islands",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 264,
+    "title": "Detect Cycle in an Undirected Graph",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 265,
+    "title": "Bipartite Graph",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 266,
+    "title": "Detect Cycle in a Directed Graph",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 267,
+    "title": "Topological Sort (Kahn's Algorithm)",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 268,
+    "title": "Course Schedule",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 269,
+    "title": "Course Schedule II",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 270,
+    "title": "Alien Dictionary",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 271,
+    "title": "Kosaraju's Algorithm",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 272,
+    "title": "Bridges in a Graph",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 273,
+    "title": "Articulation Points in a Graph",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 274,
+    "title": "Minimum Height Trees",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 275,
+    "title": "Minimum Rotations to Open Lock",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 276,
+    "title": "Snakes and Ladders",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 277,
+    "title": "Shortest Path to Get All Keys",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 278,
+    "title": "Number of Closed Islands",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 279,
+    "title": "Coloring A Border",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 280,
+    "title": "Number of Enclaves",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 281,
+    "title": "Time Needed to Inform All Employees",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 282,
+    "title": "Find Eventual Safe States",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 283,
+    "title": "Strange Printer II",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 284,
+    "title": "Sequence Reconstruction",
+    "topic": "Graphs: Traversal & Ordering"
+  },
+  {
+    "id": 285,
+    "title": "Shortest Path in an Undirected Graph with Unit Weights",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 286,
+    "title": "Shortest Distance in a Binary Maze",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 287,
+    "title": "Shortest Path in a Directed Acyclic Graph",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 288,
+    "title": "Dijkstra's Algorithm",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 289,
+    "title": "Network Delay Time",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 290,
+    "title": "Path With Minimum Effort",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 291,
+    "title": "Cheapest Flights Within K Stops",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 292,
+    "title": "Bellman-Ford Algorithm",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 293,
+    "title": "Floyd-Warshall Algorithm",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 294,
+    "title": "Word Ladder",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 295,
+    "title": "Word Ladder II",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 296,
+    "title": "Reconstruct Itinerary",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 297,
+    "title": "Swim in Rising Water",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 298,
+    "title": "Path With Maximum Probability",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 299,
+    "title": "Shortest Path in Binary Matrix",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 300,
+    "title": "As Far from Land as Possible",
+    "topic": "Graphs: Shortest Paths & Advanced"
+  },
+  {
+    "id": 301,
+    "title": "Disjoint Set Union",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 302,
+    "title": "Redundant Connection",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 303,
+    "title": "Number of Connected Components in an Undirected Graph",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 304,
+    "title": "Graph Valid Tree",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 305,
+    "title": "Find the Minimum Spanning Tree Weight",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 306,
+    "title": "Min Cost to Connect All Points",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 307,
+    "title": "Number of Operations to Make Network Connected",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 308,
+    "title": "Accounts Merge",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 309,
+    "title": "Number of Islands II",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 310,
+    "title": "Making a Large Island",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 311,
+    "title": "Satisfiability of Equality Equations",
+    "topic": "Graphs: DSU & MST"
+  },
+  {
+    "id": 312,
+    "title": "Climbing Stairs",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 313,
+    "title": "Min Cost Climbing Stairs",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 314,
+    "title": "Frog Jump with K Distances",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 315,
+    "title": "House Robber",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 316,
+    "title": "House Robber II",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 317,
+    "title": "Ninja's Training",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 318,
+    "title": "Decode Ways",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 319,
+    "title": "Word Break",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 320,
+    "title": "Check if There is a Valid Partition",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 321,
+    "title": "Frog Jump",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 322,
+    "title": "Minimum Cost For Tickets",
+    "topic": "DP: State Transitions"
+  },
+  {
+    "id": 323,
+    "title": "0/1 Knapsack",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 324,
+    "title": "Partition Equal Subset Sum",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 325,
+    "title": "Partition a Set into Two Subsets with Minimum Absolute Sum Difference",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 326,
+    "title": "Target Sum",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 327,
+    "title": "Ones and Zeroes",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 328,
+    "title": "Last Stone Weight II",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 329,
+    "title": "Coin Change / Minimum Coins",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 330,
+    "title": "Coin Change II",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 331,
+    "title": "Perfect Squares",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 332,
+    "title": "Number of Ways to Wear Different Hats",
+    "topic": "DP: Knapsack & Subsets"
+  },
+  {
+    "id": 333,
+    "title": "Unique Paths",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 334,
+    "title": "Unique Paths II",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 335,
+    "title": "Minimum Path Sum",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 336,
+    "title": "Triangle",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 337,
+    "title": "Minimum Falling Path Sum",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 338,
+    "title": "Maximal Square",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 339,
+    "title": "Longest Increasing Path in a Matrix",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 340,
+    "title": "Dungeon Game",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 341,
+    "title": "Cherry Pickup",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 342,
+    "title": "Cherry Pickup II",
+    "topic": "DP: Grids"
+  },
+  {
+    "id": 343,
+    "title": "Longest Palindromic Substring",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 344,
+    "title": "Palindromic Substrings",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 345,
+    "title": "Longest Common Subsequence",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 346,
+    "title": "Longest Common Substring",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 347,
+    "title": "Longest Palindromic Subsequence",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 348,
+    "title": "Interleaving String",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 349,
+    "title": "Distinct Subsequences",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 350,
+    "title": "Edit Distance",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 351,
+    "title": "Minimum ASCII Delete Sum for Two Strings",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 352,
+    "title": "Shortest Common Supersequence",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 353,
+    "title": "Wildcard Matching",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 354,
+    "title": "Regular Expression Matching",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 355,
+    "title": "Count Different Palindromic Subsequences",
+    "topic": "DP: Strings & Subsequences"
+  },
+  {
+    "id": 356,
+    "title": "Longest Increasing Subsequence",
+    "topic": "DP: LIS & Sequence Optimization"
+  },
+  {
+    "id": 357,
+    "title": "Number of Longest Increasing Subsequences",
+    "topic": "DP: LIS & Sequence Optimization"
+  },
+  {
+    "id": 358,
+    "title": "Largest Divisible Subset",
+    "topic": "DP: LIS & Sequence Optimization"
+  },
+  {
+    "id": 359,
+    "title": "Maximum Length of Pair Chain",
+    "topic": "DP: LIS & Sequence Optimization"
+  },
+  {
+    "id": 360,
+    "title": "Longest String Chain",
+    "topic": "DP: LIS & Sequence Optimization"
+  },
+  {
+    "id": 361,
+    "title": "Russian Doll Envelopes",
+    "topic": "DP: LIS & Sequence Optimization"
+  },
+  {
+    "id": 362,
+    "title": "Wiggle Subsequence",
+    "topic": "DP: LIS & Sequence Optimization"
+  },
+  {
+    "id": 363,
+    "title": "Best Time to Buy and Sell Stock II",
+    "topic": "DP: Stocks"
+  },
+  {
+    "id": 364,
+    "title": "Best Time to Buy and Sell Stock III",
+    "topic": "DP: Stocks"
+  },
+  {
+    "id": 365,
+    "title": "Best Time to Buy and Sell Stock IV",
+    "topic": "DP: Stocks"
+  },
+  {
+    "id": 366,
+    "title": "Best Time to Buy and Sell Stock with Cooldown",
+    "topic": "DP: Stocks"
+  },
+  {
+    "id": 367,
+    "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+    "topic": "DP: Stocks"
+  },
+  {
+    "id": 368,
+    "title": "Matrix Chain Multiplication",
+    "topic": "DP: Partition & Advanced"
+  },
+  {
+    "id": 369,
+    "title": "Burst Balloons",
+    "topic": "DP: Partition & Advanced"
+  },
+  {
+    "id": 370,
+    "title": "Palindrome Partitioning II",
+    "topic": "DP: Partition & Advanced"
+  },
+  {
+    "id": 371,
+    "title": "Maximum Profit in Job Scheduling",
+    "topic": "DP: Partition & Advanced"
+  },
+  {
+    "id": 372,
+    "title": "Maximum Sum of 3 Non-Overlapping Subarrays",
+    "topic": "DP: Partition & Advanced"
+  },
+  {
+    "id": 373,
+    "title": "Strange Printer",
+    "topic": "DP: Partition & Advanced"
+  },
+  {
+    "id": 374,
+    "title": "Minimum Difficulty of a Job Schedule",
+    "topic": "DP: Partition & Advanced"
+  },
+  {
+    "id": 375,
+    "title": "Maximize Score After N Operations",
+    "topic": "DP: Partition & Advanced"
+  },
+  {
+    "id": 376,
+    "title": "Shortest Superstring",
+    "topic": "DP: Partition & Advanced"
+  },
+  {
+    "id": 377,
+    "title": "Rabin-Karp Algorithm",
+    "topic": "String Matching"
+  },
+  {
+    "id": 378,
+    "title": "Z Function",
+    "topic": "String Matching"
+  },
+  {
+    "id": 379,
+    "title": "KMP Algorithm (LPS Array)",
+    "topic": "String Matching"
+  },
+  {
+    "id": 380,
+    "title": "Shortest Palindrome",
+    "topic": "String Matching"
+  },
+  {
+    "id": 381,
+    "title": "Single Number",
+    "topic": "Bit Manipulation"
+  },
+  {
+    "id": 382,
+    "title": "Single Number II",
+    "topic": "Bit Manipulation"
+  },
+  {
+    "id": 383,
+    "title": "Single Number III",
+    "topic": "Bit Manipulation"
+  },
+  {
+    "id": 384,
+    "title": "Counting Bits",
+    "topic": "Bit Manipulation"
+  },
+  {
+    "id": 385,
+    "title": "Reverse Bits",
+    "topic": "Bit Manipulation"
+  },
+  {
+    "id": 386,
+    "title": "Missing Number",
+    "topic": "Bit Manipulation"
+  },
+  {
+    "id": 387,
+    "title": "Find the Repeating and Missing Number",
+    "topic": "Bit Manipulation"
+  },
+  {
+    "id": 388,
+    "title": "Sum of Two Integers",
+    "topic": "Bit Manipulation"
+  },
+  {
+    "id": 389,
+    "title": "Reverse Integer",
+    "topic": "Bit Manipulation"
+  },
+  {
+    "id": 390,
+    "title": "Rotate Image",
+    "topic": "Matrix Manipulation"
+  },
+  {
+    "id": 391,
+    "title": "Spiral Matrix",
+    "topic": "Matrix Manipulation"
+  },
+  {
+    "id": 392,
+    "title": "Set Matrix Zeroes",
+    "topic": "Matrix Manipulation"
+  },
+  {
+    "id": 393,
+    "title": "Game of Life",
+    "topic": "Matrix Manipulation"
+  },
+  {
+    "id": 394,
+    "title": "Happy Number",
+    "topic": "Mathematics & Geometry"
+  },
+  {
+    "id": 395,
+    "title": "Pow(x, n)",
+    "topic": "Mathematics & Geometry"
+  },
+  {
+    "id": 396,
+    "title": "Multiply Strings",
+    "topic": "Mathematics & Geometry"
+  },
+  {
+    "id": 397,
+    "title": "Detect Squares",
+    "topic": "Mathematics & Geometry"
+  },
+  {
+    "id": 398,
+    "title": "Max Points on a Line",
+    "topic": "Mathematics & Geometry"
+  },
+  {
+    "id": 399,
+    "title": "Count Primes in Range L to R",
+    "topic": "Number Theory"
+  },
+  {
+    "id": 400,
+    "title": "Count Primes",
+    "topic": "Number Theory"
+  }
+]
