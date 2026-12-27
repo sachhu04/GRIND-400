@@ -27,10 +27,10 @@ export function ProblemDetail({ problem, entry, actions, onClose, onNotes, onRev
         <span className="muted">{shuffle.canContinue ? 'Random practice' : 'No other unsolved problems'}</span>
         <Button onClick={shuffle.run} disabled={!shuffle.canContinue}><Shuffle size={16} /> Shuffle again</Button>
       </div>}
-      <div className="detail-state"><Difficulty value={problem.difficulty} />
+      <div className="detail-state detail-changing" key={problem.id}><Difficulty value={problem.difficulty} />
         <StatusSelect title={problem.title} status={entry.status} onChange={(value) => actions.status(problem.id, value)} />
       </div>
-      <section className="detail-section"><h3>Practice</h3><PracticeLinks problem={problem} /></section>
+      <section className="detail-section detail-changing" key={`practice-${problem.id}`}><h3>Practice</h3><PracticeLinks problem={problem} /></section>
       <div className="detail-buttons">
         <Button tone={isSolved(entry) ? 'default' : 'primary'} onClick={() => actions.status(problem.id, isSolved(entry) ? 'Not Started' : 'Solved')}>
           <Check size={16} />{isSolved(entry) ? 'Undo solve' : 'Mark solved'}

@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useLayoutEffect, useState, type SetStateAction } from 'react'
+import { lazy, Suspense, useCallback, useLayoutEffect, useRef, useState, type SetStateAction } from 'react'
 import { Landing } from './features/Landing'
 import { createDemo } from './state/demo'
 import { useRoute } from './state/navigation'
@@ -13,6 +13,7 @@ export default function App() {
   const [demo, setDemo] = useState<Progress>()
   const progress = demo ?? saved.progress
   const theme = progress.settings.theme
+  const previousTheme = useRef(theme)
   const updateDemo = useCallback((update: SetStateAction<Progress>) => setDemo((previous) =>
     previous && (typeof update === 'function' ? update(previous) : update)), [])
   const setProgress = demo ? updateDemo : saved.setProgress
@@ -21,8 +22,13 @@ export default function App() {
   }))
 
   useLayoutEffect(() => {
-    document.documentElement.dataset.theme = theme
+    const root = document.documentElement
+    if (previousTheme.current !== theme) root.classList.add('theme-transition')
+    previousTheme.current = theme
+    root.dataset.theme = theme
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#09090b' : '#f6f7f4')
+    const timer = window.setTimeout(() => root.classList.remove('theme-transition'), 400)
+    return () => { window.clearTimeout(timer); root.classList.remove('theme-transition') }
   }, [theme])
 
   if (page === 'home') return <Landing theme={theme} onTheme={toggleTheme} />

@@ -134,6 +134,7 @@ export default function Workspace({ page, params, progress, setProgress, replace
     {demo && <div className="demo-banner"><p><strong>Demo mode</strong> · Changes are temporary.</p><button type="button" className="text-link" onClick={onDemo}>Exit demo</button></div>}
     {storageIssue && <p role="alert" className="storage-error">{storageIssue.message}</p>}
     <Suspense fallback={<p className="route-loading" role="status">Loading {page}…</p>}>
+      <div className="route-content" key={page}>
       {page === 'overview' && summary && <Overview progress={progress} summary={summary} today={today} onShuffle={shuffle} />}
       {page === 'sheet' && <ProblemSheet progress={progress} params={params} actions={actions} onShuffle={shuffle} />}
       {page === 'revision' && <Review key="revision" progress={progress} today={today} actions={actions} onReviewed={onReviewed} />}
@@ -141,6 +142,7 @@ export default function Workspace({ page, params, progress, setProgress, replace
       {page === 'analytics' && summary && <Analytics progress={progress} summary={summary} today={today} />}
       {page === 'settings' && <Settings progress={progress} setProgress={setProgress} replaceProgress={replaceProgress}
         notify={notify} savedCopy={storageIssue?.savedCopy} demo={demo} onDemo={onDemo} />}
+      </div>
     </Suspense>
     {shortcuts && <Shortcuts onClose={() => setShortcuts(false)} />}
     <Suspense fallback={<p className="sr-only" role="status">Loading dialog…</p>}>

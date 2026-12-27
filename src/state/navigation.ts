@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { flushSync } from 'react-dom'
 
 export const pages = ['overview', 'sheet', 'revision', 'bookmarks', 'analytics', 'settings'] as const
 export type WorkspacePage = typeof pages[number]
@@ -33,7 +34,15 @@ export const openProblem = (id: number) => go('sheet', new URLSearchParams({ pro
 export function useRoute() {
   const [route, setRoute] = useState(readRoute)
   useEffect(() => {
-    const update = () => setRoute(readRoute())
+    const update = () => {
+      const next = readRoute()
+      const currentPage = document.documentElement.dataset.routePage
+      if (currentPage !== next.page && document.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.startViewTransition(() => { flushSync(() => setRoute(next)) })
+      } else setRoute(next)
+      document.documentElement.dataset.routePage = next.page
+    }
+    document.documentElement.dataset.routePage = readRoute().page
     window.addEventListener('hashchange', update)
     return () => window.removeEventListener('hashchange', update)
   }, [])

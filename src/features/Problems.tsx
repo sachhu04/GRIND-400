@@ -73,9 +73,10 @@ export function ProblemSheet({ progress, params, actions, onShuffle }: { progres
           <input type="search" aria-label="Filter problems by title or number" placeholder="Search by title, topic, or number…" maxLength={150}
             value={filters.q} onChange={(event) => change('q', event.target.value)} />
         </label>
-        <Button aria-expanded={showFilters} aria-controls="sheet-filters" onClick={() => setShowFilters(!showFilters)}><Filter size={15} /> Filters <ChevronDown size={14} /></Button>
+        <Button aria-expanded={showFilters} aria-controls="sheet-filters" onClick={() => setShowFilters(!showFilters)}><Filter size={15} /> Filters <ChevronDown className="filter-chevron" size={14} /></Button>
       </div>
-      <div id="sheet-filters" className="sheet-filter-grid" hidden={!showFilters}>
+      <div id="sheet-filters" className={`sheet-filter-panel ${showFilters ? 'is-open' : ''}`} inert={!showFilters}>
+        <div className="sheet-filter-grid">
         {options.map(({ key, label, values }) => <label key={key}>
           <span>{key === 'sort' ? 'Sort within topics' : key.charAt(0).toUpperCase() + key.slice(1)}</span>
           <select aria-label={key === 'sort' ? 'Sort within topics' : key.charAt(0).toUpperCase() + key.slice(1)} value={filters[key]} onChange={(event) => change(key, event.target.value)}>
@@ -84,6 +85,7 @@ export function ProblemSheet({ progress, params, actions, onShuffle }: { progres
         </label>)}
         <label className="sheet-check"><input type="checkbox" checked={filters.bookmarked} onChange={(event) => change('bookmarked', event.target.checked)} /> Bookmarked</label>
         <label className="sheet-check"><input type="checkbox" checked={filters.review} onChange={(event) => change('review', event.target.checked)} /> Marked for revision</label>
+        </div>
       </div>
     </section>
     <div className="sheet-toolbar"><span aria-live="polite"><Layers3 size={15} /> {result.length} {result.length === 1 ? 'problem' : 'problems'} · {groups.length} {groups.length === 1 ? 'topic' : 'topics'}</span>

@@ -40,8 +40,8 @@ export function Modal({ open, onClose, title, description, className = '', initi
         }}>
           <div className="modal-heading">
             <div>
-              <Dialog.Title>{title}</Dialog.Title>
-              <Dialog.Description>{description}</Dialog.Description>
+              <Dialog.Title key={title} className="dialog-title">{title}</Dialog.Title>
+              <Dialog.Description key={description} className="dialog-description">{description}</Dialog.Description>
             </div>
             <Dialog.Close asChild><IconButton label="Close dialog"><X size={18} /></IconButton></Dialog.Close>
           </div>

@@ -28,7 +28,7 @@ export function Review({ bookmarksOnly = false, progress, today, actions, onRevi
     {!bookmarksOnly && <div className="view-switch" role="group" aria-label="Revision views">{views.map((item) =>
       <Button key={item} aria-pressed={item === view} tone="quiet" onClick={() => setView(item)}>{item} <small>{collections[item].length}</small></Button>
     )}</div>}
-    <section className="panel review-panel" aria-label={current}>
+    <section className="panel review-panel" aria-label={current} key={current}>
       {!filtered.length ? <Empty icon={current === 'Bookmarks' ? <Bookmark size={22} /> : <RotateCcw size={22} />}
         title={`No ${current === 'Revision queue' ? 'problems queued' : current === 'Attempted' ? 'attempted problems' : current.toLowerCase()} yet`}>
         {current === 'Revision queue' ? 'Mark a problem for revision to find it here.' : 'Use the problem sheet to update your workspace.'}
