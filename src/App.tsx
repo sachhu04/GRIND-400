@@ -27,7 +27,7 @@ export default function App() {
     previousTheme.current = theme
     root.dataset.theme = theme
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#09090b' : '#f6f7f4')
-    const timer = window.setTimeout(() => root.classList.remove('theme-transition'), 400)
+    const timer = window.setTimeout(() => root.classList.remove('theme-transition'), 250)
     return () => { window.clearTimeout(timer); root.classList.remove('theme-transition') }
   }, [theme])
 

@@ -66,18 +66,18 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 ::view-transition-old(root), ::view-transition-new(root) {
-  animation-duration: .4s;
+  animation-duration: .24s;
   animation-timing-function: ease-in-out;
 }
 @supports not (view-transition-name: none) {
-  .route-content, .landing { animation: fade-in .35s ease-out; }
+  .route-content, .landing { animation: fade-in .24s ease-out; }
 }
 body { margin: 0; min-width: 320px; }
 button, input, select, textarea { color: inherit; font: inherit; margin: 0; }
 button, a { -webkit-tap-highlight-color: transparent; }
 :where(button, a) { transition: color .2s ease, background-color .2s ease, border-color .2s ease; }
 .theme-transition, .theme-transition *, .theme-transition *::before, .theme-transition *::after {
-  transition: color .35s ease, background-color .35s ease, border-color .35s ease, fill .35s ease, stroke .35s ease, box-shadow .35s ease;
+  transition: color .25s ease, background-color .25s ease, border-color .25s ease, fill .25s ease, stroke .25s ease, box-shadow .25s ease;
 }
 button { border: 0; padding: 0; background: transparent; cursor: pointer; }
 button:disabled { opacity: .55; cursor: not-allowed; }
@@ -277,7 +277,7 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
 .sheet-search-row .search-field { flex: 1; }
 .filter-chevron { transition: transform .25s ease; }
 [aria-expanded="true"] > .filter-chevron { transform: rotate(180deg); }
-.sheet-filter-panel { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .3s ease, opacity .25s ease; }
+.sheet-filter-panel { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .24s ease, opacity .2s ease; }
 .sheet-filter-panel.is-open { grid-template-rows: 1fr; opacity: 1; }
 .sheet-filter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(137px,1fr)); gap: 12px; overflow: hidden; min-height: 0; }
 .sheet-filter-grid::before { content: ''; grid-column: 1 / -1; height: 1px; margin-bottom: -1px; }
